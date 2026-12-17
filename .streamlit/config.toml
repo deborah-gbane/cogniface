@@ -1,0 +1,6 @@
+[server]
+# Données biométriques : accessible depuis cet ordinateur uniquement.
+address = "localhost"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,16 @@
+# Secrets et données personnelles : ne jamais publier
+.env
+data/
+
+.venv*/
+__pycache__/
+.pytest_cache/
+.agents/
+
+# Anciennes copies de travail
+sauvegardes/
+*.bak*
+*.save
+*.sauvegarde*
+*.avant_*
+*_avant_*.py

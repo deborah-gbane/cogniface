@@ -1,0 +1,95 @@
+{
+  "jeu": "lfw",
+  "images": 13233,
+  "images_sans_visage_detecte": 18,
+  "personnes": 5747,
+  "inscrits_test": 155,
+  "cible_inconnus_acceptes": 0.001,
+  "seuil_calibre": 0.36,
+  "seuil_application": 0.45,
+  "test_au_seuil_calibre": {
+    "seuil": 0.36,
+    "employes_reconnus": {
+      "n": 863,
+      "total": 866,
+      "taux": 0.99654,
+      "ic95": [
+        0.98986,
+        0.99882
+      ]
+    },
+    "employes_refuses": {
+      "n": 3,
+      "total": 866,
+      "taux": 0.00346,
+      "ic95": [
+        0.00118,
+        0.01014
+      ]
+    },
+    "employes_confondus": {
+      "n": 0,
+      "total": 866,
+      "taux": 0.0,
+      "ic95": [
+        0.0,
+        0.00442
+      ]
+    },
+    "inconnus_acceptes": {
+      "n": 4,
+      "total": 2718,
+      "taux": 0.00147,
+      "ic95": [
+        0.00057,
+        0.00378
+      ]
+    }
+  },
+  "test_au_seuil_application": {
+    "seuil": 0.45,
+    "employes_reconnus": {
+      "n": 863,
+      "total": 866,
+      "taux": 0.99654,
+      "ic95": [
+        0.98986,
+        0.99882
+      ]
+    },
+    "employes_refuses": {
+      "n": 3,
+      "total": 866,
+      "taux": 0.00346,
+      "ic95": [
+        0.00118,
+        0.01014
+      ]
+    },
+    "employes_confondus": {
+      "n": 0,
+      "total": 866,
+      "taux": 0.0,
+      "ic95": [
+        0.0,
+        0.00442
+      ]
+    },
+    "inconnus_acceptes": {
+      "n": 2,
+      "total": 2718,
+      "taux": 0.00074,
+      "ic95": [
+        0.0002,
+        0.00268
+      ]
+    }
+  },
+  "plus_haut_score_inconnus": [
+    0.817,
+    0.62,
+    0.382,
+    0.361,
+    0.359
+  ]
+}
